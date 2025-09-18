@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.pdb
+*.suo
+*.user
+*.useros
+*.userprefs
+*.ncb
+*.aps
+*.obj
+*.exe
+*.dll
+*.class
+*.cache
+*.bak
+*.log
+*.vspscc
+*.vssscc
+*.build-info
+
+# Binaries
+[Dd]ebug/
+[Rr]elease/
+*.bin
+*.obj
+
+# Packages
+packages/
+node_modules/

@@ -1,0 +1,6 @@
+@OgrenciOtomasyonSistemi.Backend_HostAddress = http://localhost:5287
+
+GET {{OgrenciOtomasyonSistemi.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
